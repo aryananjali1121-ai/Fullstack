@@ -8,13 +8,13 @@ git init
 git add .
 
 :: Commit with timestamp
-git commit -m "Full Stack project updated"
+git commit -m "Full Stack project updated 2"
 
 :: Ensure branch is main
 git branch -M main
 
 :: Set or update remote (fixes 'already exists' error)
-git remote set-url origin https://github.com/aryananjali1121-ai/New-next-repo-demo.git
+git remote set-url origin https://github.com/aryananjali1121-ai/demo2.git
 
 :: Push to GitHub
 git push -u origin main
