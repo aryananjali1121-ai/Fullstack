@@ -1,5 +1,5 @@
 @echo off
-cd /d "G:\kushal drive g\coding\Full Stack Development\Project\Protfilo"
+cd /d "C:\ARFST"
 
 :: Initialize git if not already
 git init
@@ -8,15 +8,16 @@ git init
 git add .
 
 :: Commit with timestamp
-git commit -m "Update portfolio website %date% %time%"
+git commit -m "Full Stack project updated"
 
 :: Ensure branch is main
 git branch -M main
 
 :: Set or update remote (fixes 'already exists' error)
-git remote set-url origin https://github.com/kushal731/profile.git
+git remote set-url origin https://github.com/aryananjali1121-ai/New-next-repo-demo.git
 
 :: Push to GitHub
 git push -u origin main
 
 pause
+ 
