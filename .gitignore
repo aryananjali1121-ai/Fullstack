@@ -1,0 +1,10 @@
+# React frontend
+em-project-view/node_modules/
+em-project-view/build/
+
+# Spring Boot backend
+em-project/target/
+
+# Common ignores
+*.log
+.DS_Store
