@@ -1,0 +1,10 @@
+body {
+  margin: 0; /* removes default white margin around the page */
+  height: 100vh; /* makes body fill the full viewport height */
+  background-image: url('./images/background.png');
+  background-size: cover;       /* scales image to cover entire screen */
+  background-position: center;  /* keeps image centered */
+  background-repeat: no-repeat; /* prevents tiling */
+  color:#ffffff;
+}
+
